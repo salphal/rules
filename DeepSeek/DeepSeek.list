@@ -1,0 +1,11 @@
+# NAME: DeepSeek
+# AUTHOR: alphal
+# REPO: https://github.com/alphal/ios_rule_script
+# UPDATED: 2025-10-14 14:17:13
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 2
+# TOTAL: 3
+
+DOMAIN,deepseek.com
+DOMAIN-SUFFIX,api.deepseek.com
+DOMAIN-SUFFIX,deepseek.com
